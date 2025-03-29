@@ -120,5 +120,3 @@ System design is the process of defining the architecture, components, and inter
 [Trade-offs & alternatives](https://github.com/llalov/System-Design-Blueprint/wiki/Home/_edit#trade-offs--alternatives)
 
 [Justify decisions](https://github.com/llalov/System-Design-Blueprint/wiki/Home/_edit#justify-decisions)
-
-
