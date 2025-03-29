@@ -13,7 +13,7 @@ System design is the process of defining the architecture, components, and inter
 * Maintainability – Modularity, clear boundaries
 * Consistency, CAP theorem – Trade-offs between Consistency, Availability, and Partition tolerance
 
-🔹 [2. Key Components & Patterns](./2---Key-Components-&-Patterns)
+🔹 [2. Key Components & Patterns](./2-‐-Key-Components-&-Patterns)
 * Load Balancer
 * Web/API Servers
 * Application Services
