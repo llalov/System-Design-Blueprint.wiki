@@ -7,7 +7,7 @@ System design is the process of defining the architecture, components, and inter
 
 🔹 1. Foundations of System Design
 
-[Scalability – Vertical vs Horizontal scaling](https://github.com/llalov/System-Design-Blueprint/wiki/Home/_edit#scalability)
+[Scalability – [Vertical vs Horizontal scaling](https://github.com/llalov/System-Design-Blueprint/wiki/Home/_edit#scalability)
 
 [Availability – High availability, failover, redundancy](https://github.com/llalov/System-Design-Blueprint/wiki/Home/_edit#availability)
 
