@@ -5,7 +5,7 @@ System design is the process of defining the architecture, components, and inter
 
 📘 **System Design Fundamentals**
 
-🔹 [1. Foundations of System Design](./1---Foundations-of-System-Design)
+🔹 [1. Foundations of System Design](./1-‐-Foundations-of-System-Design)
 * Scalability – Vertical vs Horizontal scaling
 * Availability – High availability, failover, redundancy
 * Reliability – Fault tolerance, retries, idempotency
