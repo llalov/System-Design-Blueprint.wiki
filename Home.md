@@ -122,18 +122,4 @@ System design is the process of defining the architecture, components, and inter
 * [Justify decisions](https://github.com/llalov/System-Design-Blueprint/wiki/Home/_edit#justify-decisions)
 
 
-🔹 Scalability
-<a name="scalability"></a>
-Vertical Scaling: Adding more power (CPU, RAM) to a single machine.
-Horizontal Scaling: Adding more machines to handle load.
-Use cases, trade-offs, and real-world examples can go here.
-
-🔹 Availability
-<a name="availability"></a>
-Explanation of redundancy, failover strategies, uptime goals, and SLAs.
-
-🔹 Reliability
-<a name="reliability"></a>
-Define retries, idempotent operations, and fault isolation.
-
 
