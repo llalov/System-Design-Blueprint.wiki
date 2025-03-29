@@ -25,7 +25,7 @@ System design is the process of defining the architecture, components, and inter
 * Authentication & Authorization
 * Monitoring & Logging
 
-🔹 [3. Common Architectural Patterns](./3---Common-Architectural-Patterns)
+🔹 [3. Common Architectural Patterns](./3-‐-Common-Architectural-Patterns)
 * Monolith vs Microservices
 * Event-driven architecture
 * RESTful APIs / gRPC
@@ -33,25 +33,25 @@ System design is the process of defining the architecture, components, and inter
 * Saga / Orchestration
 * Circuit Breaker / Retry Patterns
 
-🔹 [4. Database Design Basics](./4---Database-Design-Basics)
+🔹 [4. Database Design Basics](./4-‐-Database-Design-Basics)
 * Normalization / denormalization
 * Indexing and query optimization
 * Sharding, replication
 * Transactions and isolation levels
 
-🔹 [5. Caching Strategy](./5---Caching-Strategy)
+🔹 [5. Caching Strategy](./5-‐-Caching-Strategy)
 * TTL, eviction policies
 * Cache aside / Read-through / Write-through
 * Cache invalidation
 
-🔹 [6. Scaling Techniques](./6---Scaling-Techniques)
+🔹 [6. Scaling Techniques](./6-‐-Scaling-Techniques)
 * Load balancing (round robin, least connections)
 * Horizontal scaling via stateless services
 * Database replication/sharding
 * CDN for static content
 * Asynchronous processing (queues, workers)
 
-🔹 [7. Security Fundamentals](./7---Security-Fundamentals)
+🔹 [7. Security Fundamentals](./7-‐-Security-Fundamentals)
 * HTTPS
 * Authentication (OAuth2, JWT)
 * Authorization (RBAC, ABAC)
@@ -59,7 +59,7 @@ System design is the process of defining the architecture, components, and inter
 * Rate limiting, throttling
 * Input validation, SQL injection prevention
 
-🔹 [8. Design Process](./8---Design-Process)
+🔹 [8. Design Process](./8-‐-Design-Process)
 * Clarify requirements
 * Define system boundaries and components
 * Data flow and high-level architecture
