@@ -4,6 +4,7 @@
 System design is the process of defining the architecture, components, and interactions of a system to meet specific requirements. This guide provides a structured approach to understanding the fundamental concepts, principles, and best practices of system design.
 
 📘 System Design Fundamentals
+
 🔹 1. Foundations of System Design
 [Scalability – Vertical vs Horizontal scaling](https://github.com/llalov/System-Design-Blueprint/wiki/Home/_edit#scalability)
 
