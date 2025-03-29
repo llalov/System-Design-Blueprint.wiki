@@ -6,6 +6,7 @@ System design is the process of defining the architecture, components, and inter
 📘 System Design Fundamentals
 
 🔹 1. Foundations of System Design
+
 [Scalability – Vertical vs Horizontal scaling](https://github.com/llalov/System-Design-Blueprint/wiki/Home/_edit#scalability)
 
 [Availability – High availability, failover, redundancy](https://github.com/llalov/System-Design-Blueprint/wiki/Home/_edit#availability)
@@ -19,6 +20,7 @@ System design is the process of defining the architecture, components, and inter
 [Consistency, CAP theorem – Trade-offs between Consistency, Availability, and Partition tolerance](https://github.com/llalov/System-Design-Blueprint/wiki/Home/_edit#consistency-cap-theorem)
 
 🔹 2. Key Components & Patterns
+
 [Load Balancer](https://github.com/llalov/System-Design-Blueprint/wiki/Home/_edit#load-balancer)
 
 [Web/API Servers](https://github.com/llalov/System-Design-Blueprint/wiki/Home/_edit#webapi-servers)
@@ -40,6 +42,7 @@ System design is the process of defining the architecture, components, and inter
 [Monitoring & Logging](https://github.com/llalov/System-Design-Blueprint/wiki/Home/_edit#monitoring--logging)
 
 🔹 3. Common Architectural Patterns
+
 [Monolith vs Microservices](https://github.com/llalov/System-Design-Blueprint/wiki/Home/_edit#monolith-vs-microservices)
 
 [Event-driven architecture](https://github.com/llalov/System-Design-Blueprint/wiki/Home/_edit#event-driven-architecture)
@@ -53,6 +56,7 @@ System design is the process of defining the architecture, components, and inter
 [Circuit Breaker / Retry Patterns](https://github.com/llalov/System-Design-Blueprint/wiki/Home/_edit#circuit-breaker--retry-patterns)
 
 🔹 4. Database Design Basics
+
 [Normalization / denormalization](https://github.com/llalov/System-Design-Blueprint/wiki/Home/_edit#normalization--denormalization)
 
 [Indexing and query optimization](https://github.com/llalov/System-Design-Blueprint/wiki/Home/_edit#indexing-and-query-optimization)
@@ -62,6 +66,7 @@ System design is the process of defining the architecture, components, and inter
 [Transactions and isolation levels](https://github.com/llalov/System-Design-Blueprint/wiki/Home/_edit#transactions-and-isolation-levels)
 
 🔹 5. Caching Strategy
+
 [TTL, eviction policies](https://github.com/llalov/System-Design-Blueprint/wiki/Home/_edit#ttl-eviction-policies)
 
 [Cache aside / Read-through / Write-through](https://github.com/llalov/System-Design-Blueprint/wiki/Home/_edit#cache-aside--read-through--write-through)
@@ -69,6 +74,7 @@ System design is the process of defining the architecture, components, and inter
 [Cache invalidation](https://github.com/llalov/System-Design-Blueprint/wiki/Home/_edit#cache-invalidation)
 
 🔹 6. Scaling Techniques
+
 [Load balancing (round robin, least connections)](https://github.com/llalov/System-Design-Blueprint/wiki/Home/_edit#load-balancing)
 
 [Horizontal scaling via stateless services](https://github.com/llalov/System-Design-Blueprint/wiki/Home/_edit#horizontal-scaling)
@@ -80,6 +86,7 @@ System design is the process of defining the architecture, components, and inter
 [Asynchronous processing (queues, workers)](https://github.com/llalov/System-Design-Blueprint/wiki/Home/_edit#asynchronous-processing)
 
 🔹 7. Security Fundamentals
+
 [HTTPS](https://github.com/llalov/System-Design-Blueprint/wiki/Home/_edit#https)
 
 [Authentication (OAuth2, JWT)](https://github.com/llalov/System-Design-Blueprint/wiki/Home/_edit#authentication-oauth2-jwt)
@@ -93,6 +100,7 @@ System design is the process of defining the architecture, components, and inter
 [Input validation, SQL injection prevention](https://github.com/llalov/System-Design-Blueprint/wiki/Home/_edit#input-validation--sql-injection-prevention)
 
 🔹 8. Design Process (How to Approach a Design Problem)
+
 [Clarify requirements](https://github.com/llalov/System-Design-Blueprint/wiki/Home/_edit#clarify-requirements)
 
 [Define system boundaries and components](https://github.com/llalov/System-Design-Blueprint/wiki/Home/_edit#define-system-boundaries)
